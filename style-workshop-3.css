@@ -1,0 +1,20 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.tag {
+  display: inline-block;
+  padding: 6px 16px;
+  margin-right: 8px;
+  border: 1px solid #cbd5e1;
+  text-decoration: none;
+  color: #475569;
+}
+
+.tag.active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: white;
+}
